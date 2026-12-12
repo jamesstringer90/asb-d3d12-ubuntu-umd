@@ -1,4 +1,4 @@
 [submodule "appsandbox"]
 	path = appsandbox
 	url = https://github.com/jamesstringer90/appsandbox.git
-	branch = wip-ubuntu-on-mac
+	branch = main
